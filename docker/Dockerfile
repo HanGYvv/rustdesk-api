@@ -1,4 +1,4 @@
-FROM hangyvv/rustdesk-server-s6:v1.0.3 AS server
+FROM hangyvv/rustdesk-server-s6:v1.0.4 AS server
 
 FROM alpine
 
